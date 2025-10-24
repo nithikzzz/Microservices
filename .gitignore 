@@ -1,0 +1,37 @@
+# Ignore Maven and Gradle build output
+target/
+build/
+
+# Ignore IntelliJ IDEA files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Ignore logs
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore environment files
+.env
+
+# Ignore temporary files
+*.class
+*.jar
+*.war
+*.ear
+
+# Ignore node_modules (if frontend exists)
+node_modules/
+
+# Ignore test reports
+/test-output/
+
+# Ignore Docker volumes and MySQL data
+**/mysql/
+**/volume-data/
+**/#*
+**/*.dblwr
